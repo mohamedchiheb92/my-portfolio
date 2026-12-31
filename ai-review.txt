@@ -1,0 +1,3 @@
+I used claude as ai model to review table session in my code and explain why border marked in red
+i kept everything as it is and good to learn that boarder is red cause it an obsolete attribute
+and fixing it needs css 

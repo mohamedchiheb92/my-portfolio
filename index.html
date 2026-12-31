@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My portfolio</title>
+  </head>
+  <body>
+    <header id="home">
+      <h1>Mohamed Chiheb</h1>
+
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="about">
+        <h2>About</h2>
+        <img src="profile.jpg" alt="Photo of Mohamed Chiheb" width="200" />
+        <p>
+          I am an operations coordinator and business developer. I am now
+          learning full-stack development at GoMyCode.
+        </p>
+      </section>
+
+      <section id="work">
+        <h2>Work</h2>
+        <table border="1">
+          <tr>
+            <th>Project name</th>
+            <th>Description</th>
+            <th>Link</th>
+          </tr>
+          <tr>
+            <td>Personal Portfolio</td>
+            <td>My first web page using html</td>
+            <td><a href="#home">View portfolio</a></td>
+          </tr>
+          <tr>
+            <td>Contact Form</td>
+            <td>A form with name, email and message fields.</td>
+            <td><a href="#contact">View form</a></td>
+          </tr>
+          <tr>
+            <td>Resume Section</td>
+            <td>A downloadable resume and an audio introduction.</td>
+            <td><a href="#resume">View resume</a></td>
+          </tr>
+        </table>
+      </section>
+      <section id="resume">
+        <h2>Resume</h2>
+        <a href="resume.pdf" download>Download my resume</a>
+        <p>Listen to my introduction:</p>
+        <audio controls>
+          <source src="intro.m4a" type="audio/mp4" />
+        </audio>
+      </section>
+      <section id="contact">
+        <h2>Contact</h2>
+        <form>
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" required />
+          <br />
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required />
+          <br />
+          <label for="message">Message:</label>
+          <textarea
+            id="message"
+            name="message"
+            cols="30"
+            rows="5"
+            required
+          ></textarea>
+          <br />
+          <button type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <p>Copyright 2026 Mohamed Chiheb</p>
+    </footer>
+  </body>
+</html>
